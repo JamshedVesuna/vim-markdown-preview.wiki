@@ -1,6 +1,6 @@
 If you wish to use other browser than Google Chrome some additional steps are necessary:
 
-### Ubuntu/Debian ###
+### Ubuntu or Debian ###
 
 You need alternatives ***x-www-browser*** and ***gnome-www-browser***. So you need to run next steps:
 
